@@ -191,6 +191,16 @@
                 color: #0369a1 !important;
             }
         }
+        .language-picker { display: flex; gap: 4px; }
+        .language-button { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 48px; padding: 5px 3px; border: 1px solid transparent; border-radius: 8px; color: #94a3b8; font-size: 10px; line-height: 1.2; transition: background-color .2s, border-color .2s, color .2s; }
+        .language-button svg { width: 28px; height: 18px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(148,163,184,.25); }
+        .language-button:hover, .language-button[aria-pressed="true"] { color: #e0f2fe; background: rgba(56,189,248,.1); border-color: rgba(56,189,248,.4); }
+        .language-button:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
+        @media (max-width: 1023px) {
+            .header-content { flex-wrap: wrap; height: auto; min-height: 64px; padding-top: 12px; padding-bottom: 8px; row-gap: 8px; }
+            .language-picker { order: 3; width: 100%; justify-content: center; }
+            #ana-sayfa { padding-top: 160px; }
+        }
     </style>
 </head>
 <body class="antialiased selection:bg-sky-500/30 selection:text-sky-200">
@@ -201,29 +211,44 @@
 
     <!-- Üst Navigasyon -->
     <header class="glass-nav fixed top-0 left-0 right-0 z-50">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        <div class="header-content max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
             <a href="#ana-sayfa" class="font-mono font-bold text-base sm:text-lg tracking-wider flex items-center gap-2 text-white hover:text-sky-400 transition-colors">
                 <span class="w-2.5 h-2.5 rounded-full bg-sky-400 shadow-[0_0_12px_rgba(56,189,248,0.85)]"></span>
                 RECEP KOÇ
             </a>
 
             <!-- Masaüstü Linkler -->
-            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+            <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-300">
                 <a href="#ana-sayfa" class="hover:text-sky-400 transition-colors">Ana Sayfa</a>
                 <a href="#ozgecmis" class="hover:text-sky-400 transition-colors">Özgeçmiş</a>
                 <a href="#terminal" class="hover:text-sky-400 transition-colors">Terminal</a>
                 <a href="#iletisim" class="px-4 py-1.5 rounded-full border border-sky-400/40 text-sky-300 hover:bg-sky-400/10 transition-all">İletişim</a>
             </nav>
 
+            <div class="language-picker no-print" role="group" aria-label="Language">
+                <button type="button" class="language-button" data-language="en" aria-pressed="true" lang="en">
+                    <svg viewBox="0 0 60 36" aria-hidden="true"><path fill="#012169" d="M0 0h60v36H0z"/><path stroke="#fff" stroke-width="7" d="m0 0 60 36M60 0 0 36"/><path stroke="#c8102e" stroke-width="3" d="m0 0 60 36M60 0 0 36"/><path stroke="#fff" stroke-width="12" d="M30 0v36M0 18h60"/><path stroke="#c8102e" stroke-width="7" d="M30 0v36M0 18h60"/></svg>
+                    <span>English</span>
+                </button>
+                <button type="button" class="language-button" data-language="tr" aria-pressed="false" lang="tr">
+                    <svg viewBox="0 0 60 36" aria-hidden="true"><path fill="#e30a17" d="M0 0h60v36H0z"/><circle cx="24" cy="18" r="10" fill="#fff"/><circle cx="27" cy="18" r="8" fill="#e30a17"/><path fill="#fff" d="m38 12 1.4 4.1h4.3l-3.5 2.5 1.3 4.1-3.5-2.5-3.5 2.5 1.3-4.1-3.5-2.5h4.3z"/></svg>
+                    <span>Türkçe</span>
+                </button>
+                <button type="button" class="language-button" data-language="de" aria-pressed="false" lang="en">
+                    <svg viewBox="0 0 60 36" aria-hidden="true"><path d="M0 0h60v12H0z"/><path fill="#d00" d="M0 12h60v12H0z"/><path fill="#ffce00" d="M0 24h60v12H0z"/></svg>
+                    <span>German</span>
+                </button>
+                <button type="button" class="language-button" data-language="ja" aria-pressed="false" lang="en">
+                    <svg viewBox="0 0 60 36" aria-hidden="true"><path fill="#fff" d="M0 0h60v36H0z"/><circle cx="30" cy="18" r="11" fill="#bc002d"/></svg>
+                    <span>Japanese</span>
+                </button>
+                <button type="button" class="language-button" data-language="ru" aria-pressed="false" lang="en">
+                    <svg viewBox="0 0 60 36" aria-hidden="true"><path fill="#fff" d="M0 0h60v12H0z"/><path fill="#0039a6" d="M0 12h60v12H0z"/><path fill="#d52b1e" d="M0 24h60v12H0z"/></svg>
+                    <span>Russian</span>
+                </button>
+            </div>
             <!-- Mobil Menü Butonu -->
-            <select id="language-select" aria-label="Language / Dil" class="no-print bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-xs text-slate-200">
-                <option value="en" selected>English</option>
-                <option value="tr">Türkçe</option>
-                <option value="de">Deutsch</option>
-                <option value="ja">日本語</option>
-                <option value="ru">Русский</option>
-            </select>
-            <button id="mobile-menu-btn" aria-label="Menüyü aç" class="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/60 transition">
+            <button id="mobile-menu-btn" aria-label="Menüyü aç" class="lg:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/60 transition">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
                 </svg>
@@ -231,7 +256,7 @@
         </div>
 
         <!-- Mobil Menü -->
-        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-800/80 bg-[#0b0d12]/95 px-4 py-4 space-y-2 text-sm font-medium">
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-800/80 bg-[#0b0d12]/95 px-4 py-4 space-y-2 text-sm font-medium">
             <a href="#ana-sayfa" class="block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800/60 hover:text-sky-400">Ana Sayfa</a>
             <a href="#ozgecmis" class="block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800/60 hover:text-sky-400">Özgeçmiş</a>
             <a href="#terminal" class="block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800/60 hover:text-sky-400">Terminal</a>

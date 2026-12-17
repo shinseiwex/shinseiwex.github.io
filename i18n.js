@@ -83,7 +83,7 @@ function localizeElement(root) {
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
     let node;
     while ((node = walker.nextNode())) {
-        if (node.parentElement.closest('script, style, select, #typed-role, [data-command-input]')) continue;
+        if (node.parentElement.closest('script, style, .language-picker, #typed-role, [data-command-input]')) continue;
         if (!originalTexts.has(node)) originalTexts.set(node, node.textContent);
         const original = originalTexts.get(node);
         const normalized = original.replace(/\s+/g, ' ').trim();
@@ -101,8 +101,12 @@ function setLanguage(language) {
     currentLanguage = languageCodes.includes(language) ? language : 'en';
     document.documentElement.lang = currentLanguage;
     localizeElement(document.documentElement);
-    document.getElementById('language-select').value = currentLanguage;
+    document.querySelectorAll('[data-language]').forEach(button => {
+        button.setAttribute('aria-pressed', String(button.dataset.language === currentLanguage));
+    });
 }
 
-document.getElementById('language-select').addEventListener('change', event => setLanguage(event.target.value));
+document.querySelectorAll('[data-language]').forEach(button => {
+    button.addEventListener('click', () => setLanguage(button.dataset.language));
+});
 setLanguage('en');
