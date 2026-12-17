@@ -1,5 +1,15 @@
 // Each row contains the original Turkish text and its EN, DE, JA and RU translations.
 const languageRows = [
+    ['Ana içeriğe geç', 'Skip to content', 'Zum Inhalt springen', '本文へスキップ', 'Перейти к содержимому'],
+    ['Terminal komutu', 'Terminal command', 'Terminalbefehl', 'ターミナルコマンド', 'Команда терминала'],
+    ['Hakkımda', 'About', 'Über mich', '自己紹介', 'Обо мне'],
+    ['Ben Recep Koç. Gaziantep’te IT destek, bilgi işlem ve teknik operasyon alanlarına odaklanıyorum.', 'I am Recep Koç. I focus on IT support, IT services and technical operations in Gaziantep.', 'Ich bin Recep Koç. Mein Schwerpunkt liegt auf IT-Support, IT-Services und technischem Betrieb in Gaziantep.', 'Recep Koçです。ガズィアンテプでITサポート、情報システム、技術運用に取り組んでいます。', 'Я Реджеп Коч. Мои направления — ИТ-поддержка, ИТ-службы и техническая эксплуатация в Газиантепе.'],
+    ['Özgeçmişimde 4 teknik yetkinlik ve 2 iş deneyimi kaydı yer alıyor.', 'My resume lists 4 technical skills and 2 work experience entries.', 'Mein Lebenslauf enthält 4 technische Kenntnisse und 2 Einträge zur Berufserfahrung.', '履歴書には4つの技術スキルと2件の職務経験を掲載しています。', 'В моём резюме указаны 4 технических навыка и 2 записи об опыте работы.'],
+    ['4 teknik yetkinlik: kullanıcı desteği, donanım desteği, yazıcı kurulumu ve arıza tespiti. İngilizce seviyem A2.', 'My 4 technical skills are user support, hardware support, printer setup and troubleshooting. My English level is A2.', 'Meine 4 technischen Kenntnisse sind Anwendersupport, Hardware-Support, Druckereinrichtung und Fehlerdiagnose. Mein Englischniveau ist A2.', '4つの技術スキルは、ユーザーサポート、ハードウェアサポート、プリンター設定、障害診断です。英語はA2レベルです。', 'Мои 4 технических навыка: поддержка пользователей, поддержка оборудования, настройка принтеров и диагностика неисправностей. Мой уровень английского — A2.'],
+    ['2 iş deneyimi kaydı: Gaziantep Kolej Vakfı Özel Okulları ve Gaziantep Teknopark — ACZ İnovasyon Ar-Ge.', 'My 2 work experience entries are Gaziantep Kolej Vakfı Özel Okulları and Gaziantep Teknopark — ACZ İnovasyon Ar-Ge.', 'Meine 2 Einträge zur Berufserfahrung sind Gaziantep Kolej Vakfı Özel Okulları und Gaziantep Teknopark — ACZ İnovasyon Ar-Ge.', '2件の職務経験はGaziantep Kolej Vakfı Özel OkullarıとGaziantep Teknopark — ACZ İnovasyon Ar-Geです。', 'Мои 2 записи об опыте работы: Gaziantep Kolej Vakfı Özel Okulları и Gaziantep Teknopark — ACZ İnovasyon Ar-Ge.'],
+    ['Terminalde 6 komut var. help komut listesini, whoami adımı ve rolümü, cv özgeçmiş özetini gösterir. skills yetkinliklerimi, contact iletişim bilgilerimi gösterir. clear ekranı temizler. Bu konsol yalnızca bu sayfadaki özgeçmiş bilgilerini gösterir.', 'The terminal has 6 commands. Use help to see the list. Use whoami for my name and role, or cv for a resume summary. Use skills for my skills and contact for contact details. Use clear to clear the screen. This console only shows the resume information on this page.', 'Das Terminal hat 6 Befehle. help zeigt die Liste, whoami meinen Namen und meine Tätigkeit, cv eine Zusammenfassung des Lebenslaufs. skills zeigt meine Kenntnisse, contact die Kontaktdaten. clear leert den Bildschirm. Die Konsole zeigt nur die Lebenslaufdaten dieser Seite.', 'ターミナルには6つのコマンドがあります。helpは一覧、whoamiは氏名と職種、cvは履歴書の概要を表示します。skillsはスキル、contactは連絡先を表示します。clearは画面を消去します。このコンソールは、このページの履歴書情報のみを表示します。', 'В терминале 6 команд. help показывает список, whoami — имя и роль, cv — краткое резюме. skills показывает навыки, contact — контакты. clear очищает экран. Консоль показывает только сведения из резюме на этой странице.'],
+    ['3 iletişim alanı: ad soyad, telefon ve e-posta. Kopyala düğmeleri ilgili bilgiyi panoya kopyalar. Telefon bağlantısı arama uygulamasını, e-posta bağlantısı posta uygulamasını açar.', 'There are 3 contact fields: full name, phone and email. Each Copy button copies that field to the clipboard. The phone link opens your calling app. The email link opens your mail app.', 'Es gibt 3 Kontaktfelder: Name, Telefon und E-Mail. Die Kopieren-Tasten kopieren das jeweilige Feld in die Zwischenablage. Der Telefonlink öffnet die Telefon-App, der E-Mail-Link das Mailprogramm.', '連絡先は氏名、電話番号、メールの3項目です。コピーボタンで各項目をクリップボードにコピーできます。電話のリンクは通話アプリ、メールのリンクはメールアプリを開きます。', 'Указаны 3 контактных поля: полное имя, телефон и электронная почта. Кнопки копирования копируют соответствующие данные в буфер обмена. Ссылка на телефон открывает приложение для звонков, а ссылка на почту — почтовое приложение.'],
+    ['Bu site 5 arayüz dili sunar. Özgeçmişimde belirtilen yabancı dil İngilizce, seviyem A2.', 'This site offers 5 interface languages. The foreign language listed in my resume is English, at A2 level.', 'Diese Website bietet 5 Oberflächensprachen. Die Fremdsprache in meinem Lebenslauf ist Englisch auf Niveau A2.', 'このサイトは5つの表示言語に対応しています。履歴書に記載した外国語は英語で、レベルはA2です。', 'На сайте доступны 5 языков интерфейса. Иностранный язык в моём резюме — английский, уровень A2.'],
     ['Ana Sayfa', 'Home', 'Startseite', 'ホーム', 'Главная'],
     ['Özgeçmişi İncele', 'View Resume', 'Lebenslauf ansehen', '履歴書を見る', 'Посмотреть резюме'],
     ['Özgeçmiş', 'Resume', 'Lebenslauf', '履歴書', 'Резюме'],
@@ -110,3 +120,15 @@ document.querySelectorAll('[data-language]').forEach(button => {
     button.addEventListener('click', () => setLanguage(button.dataset.language));
 });
 setLanguage('en');
+
+/* =========================================================
+           1. MOBİL MENÜ
+        ========================================================= */
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });

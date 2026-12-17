@@ -1,0 +1,175 @@
+/* Temel Karanlık Tema & Arka Plan Işıması */
+body {
+            background-color: #0b0d12;
+            color: #e2e8f0;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .skip-link { position: fixed; top: 8px; left: 8px; z-index: 100; padding: 12px 16px; background: #0b0d12; color: #e0f2fe; border: 2px solid #38bdf8; border-radius: 8px; transform: translateY(-160%); }
+        .skip-link:focus { transform: translateY(0); }
+
+        .bg-glow {
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            background:
+                radial-gradient(circle at 15% 15%, rgba(56, 189, 248, 0.12), transparent 40%),
+                radial-gradient(circle at 85% 25%, rgba(129, 140, 248, 0.12), transparent 42%),
+                radial-gradient(circle at 50% 85%, rgba(56, 189, 248, 0.08), transparent 45%),
+                #0b0d12;
+            pointer-events: none;
+        }
+
+        #particle-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Glassmorphism Kart Stilleri */
+        .glass-card {
+            background: rgba(15, 23, 42, 0.52);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(148, 163, 184, 0.14);
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.55);
+            transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(56, 189, 248, 0.42);
+            box-shadow: 0 18px 40px -12px rgba(56, 189, 248, 0.18);
+            transform: translateY(-4px);
+        }
+
+        .glass-nav {
+            background: rgba(11, 13, 18, 0.72);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+        }
+
+        /* Gradient Başlık */
+        .text-gradient {
+            background: linear-gradient(135deg, #f8fafc 15%, #38bdf8 55%, #818cf8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* İmleç Animasyonu */
+        @keyframes blink {
+            0%, 49% { opacity: 1; }
+            50%, 100% { opacity: 0; }
+        }
+        .cursor-blink {
+            display: inline-block;
+            width: 3px;
+            height: 1.05em;
+            background-color: #38bdf8;
+            vertical-align: middle;
+            margin-left: 4px;
+            animation: blink 1s step-end infinite;
+        }
+
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Özel Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0b0d12;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(56, 189, 248, 0.35);
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(56, 189, 248, 0.6);
+        }
+
+        /* Terminal Çıktı Scrollbar */
+        #terminal-output::-webkit-scrollbar {
+            width: 6px;
+        }
+        #terminal-output::-webkit-scrollbar-thumb {
+            background: rgba(129, 140, 248, 0.4);
+            border-radius: 9999px;
+        }
+
+        /* Yazdırma / PDF Kaydet Stilleri */
+        @media print {
+            body {
+                background: #ffffff !important;
+                color: #0f172a !important;
+            }
+            .bg-glow,
+            #particle-canvas,
+            header,
+            #ana-sayfa,
+            #terminal,
+            #projeler,
+            #sistem,
+            #iletisim,
+            footer,
+            #project-modal,
+            #toast,
+            .no-print {
+                display: none !important;
+            }
+            main {
+                max-width: 100% !important;
+                padding: 0 !important;
+            }
+            #ozgecmis {
+                padding: 0 !important;
+                opacity: 1 !important;
+                transform: none !important;
+            }
+            .glass-card {
+                background: #ffffff !important;
+                backdrop-filter: none !important;
+                -webkit-backdrop-filter: none !important;
+                border: 1px solid #cbd5e1 !important;
+                box-shadow: none !important;
+                color: #0f172a !important;
+            }
+            #ozgecmis h2,
+            #ozgecmis h3,
+            #ozgecmis .text-white {
+                color: #0f172a !important;
+            }
+            #ozgecmis .text-slate-300,
+            #ozgecmis .text-slate-400 {
+                color: #334155 !important;
+            }
+            #ozgecmis .text-sky-400,
+            #ozgecmis .text-sky-300,
+            #ozgecmis .text-indigo-400,
+            #ozgecmis .text-indigo-300 {
+                color: #0369a1 !important;
+            }
+        }
+        .language-picker { display: flex; gap: 4px; }
+        .language-button { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 48px; padding: 5px 3px; border: 1px solid transparent; border-radius: 8px; color: #94a3b8; font-size: 10px; line-height: 1.2; transition: background-color .2s, border-color .2s, color .2s; }
+        .language-button svg { width: 28px; height: 18px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(148,163,184,.25); }
+        .language-button:hover, .language-button[aria-pressed="true"] { color: #e0f2fe; background: rgba(56,189,248,.1); border-color: rgba(56,189,248,.4); }
+        .language-button:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
+        @media (max-width: 1023px) {
+            .header-content { flex-wrap: wrap; height: auto; min-height: 64px; padding-top: 12px; padding-bottom: 8px; row-gap: 8px; }
+            .language-picker { order: 3; width: 100%; justify-content: center; }
+            #ana-sayfa { padding-top: 160px; }
+        }

@@ -1,0 +1,9 @@
+# Recep Koç
+> Personal resume and portfolio of Recep Koç, focused on IT support, IT services and technical operations.
+## Content
+- [Resume and technical skills](https://shinseiwex.github.io/#ozgecmis): Education, work experience, four listed technical skills and English at A2 level.
+- [About Recep Koç](https://shinseiwex.github.io/about.html): A summary of the profile and the information available on this site.
+- [Contact information](https://shinseiwex.github.io/#iletisim): The contact details published in the resume.
+## Reading notes
+The site offers English, Turkish, German, Japanese and Russian. Language options describe the interface, not the owner's language proficiency.
+The terminal is a resume navigation feature, not a live operating system shell.

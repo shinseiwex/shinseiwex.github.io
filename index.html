@@ -3,207 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Recep Koç’s resume: IT support, computer hardware, printer setup, work experience, education and contact details in Gaziantep, Türkiye.">
+    <link rel="canonical" href="https://shinseiwex.github.io/">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://shinseiwex.github.io/#person",
+          "name": "Recep Koç",
+          "url": "https://shinseiwex.github.io/",
+          "image": "https://shinseiwex.github.io/favicon.svg",
+          "sameAs": ["https://github.com/shinseiwex"],
+          "knowsAbout": ["IT support", "Computer hardware", "Printer setup", "Troubleshooting"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://shinseiwex.github.io/#website",
+          "name": "Recep Koç — Resume & Portfolio",
+          "url": "https://shinseiwex.github.io/",
+          "image": "https://shinseiwex.github.io/favicon.svg",
+          "publisher": {"@id": "https://shinseiwex.github.io/#person"}
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://shinseiwex.github.io/#webpage",
+          "url": "https://shinseiwex.github.io/",
+          "name": "Recep Koç — Resume & Portfolio",
+          "isPartOf": {"@id": "https://shinseiwex.github.io/#website"},
+          "mainEntity": {"@id": "https://shinseiwex.github.io/#person"},
+          "author": {"@id": "https://shinseiwex.github.io/#person"}
+        }
+      ]
+    }
+    </script>
     <title>Recep Koç — IT Destek, Bilgi İşlem & Teknik Operasyon</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter & JetBrains Mono -->
+<!-- Google Fonts: Inter & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                    },
-                    colors: {
-                        darkbg: '#0b0d12',
-                        surface: 'rgba(17, 24, 39, 0.55)',
-                        accentCyan: '#38bdf8',
-                        accentIndigo: '#818cf8',
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        /* Temel Karanlık Tema & Arka Plan Işıması */
-        body {
-            background-color: #0b0d12;
-            color: #e2e8f0;
-            font-family: 'Inter', sans-serif;
-            overflow-x: hidden;
-        }
-
-        .bg-glow {
-            position: fixed;
-            inset: 0;
-            z-index: -2;
-            background:
-                radial-gradient(circle at 15% 15%, rgba(56, 189, 248, 0.12), transparent 40%),
-                radial-gradient(circle at 85% 25%, rgba(129, 140, 248, 0.12), transparent 42%),
-                radial-gradient(circle at 50% 85%, rgba(56, 189, 248, 0.08), transparent 45%),
-                #0b0d12;
-            pointer-events: none;
-        }
-
-        #particle-canvas {
-            position: fixed;
-            inset: 0;
-            width: 100%;
-            height: 100%;
-            z-index: -1;
-            pointer-events: none;
-        }
-
-        /* Glassmorphism Kart Stilleri */
-        .glass-card {
-            background: rgba(15, 23, 42, 0.52);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border: 1px solid rgba(148, 163, 184, 0.14);
-            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.55);
-            transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
-        }
-
-        .glass-card:hover {
-            border-color: rgba(56, 189, 248, 0.42);
-            box-shadow: 0 18px 40px -12px rgba(56, 189, 248, 0.18);
-            transform: translateY(-4px);
-        }
-
-        .glass-nav {
-            background: rgba(11, 13, 18, 0.72);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border-bottom: 1px solid rgba(148, 163, 184, 0.12);
-        }
-
-        /* Gradient Başlık */
-        .text-gradient {
-            background: linear-gradient(135deg, #f8fafc 15%, #38bdf8 55%, #818cf8 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        /* İmleç Animasyonu */
-        @keyframes blink {
-            0%, 49% { opacity: 1; }
-            50%, 100% { opacity: 0; }
-        }
-        .cursor-blink {
-            display: inline-block;
-            width: 3px;
-            height: 1.05em;
-            background-color: #38bdf8;
-            vertical-align: middle;
-            margin-left: 4px;
-            animation: blink 1s step-end infinite;
-        }
-
-        /* Scroll Reveal */
-        .reveal {
-            opacity: 0;
-            transform: translateY(24px);
-            transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-        .reveal.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Özel Scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #0b0d12;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: rgba(56, 189, 248, 0.35);
-            border-radius: 9999px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: rgba(56, 189, 248, 0.6);
-        }
-
-        /* Terminal Çıktı Scrollbar */
-        #terminal-output::-webkit-scrollbar {
-            width: 6px;
-        }
-        #terminal-output::-webkit-scrollbar-thumb {
-            background: rgba(129, 140, 248, 0.4);
-            border-radius: 9999px;
-        }
-
-        /* Yazdırma / PDF Kaydet Stilleri */
-        @media print {
-            body {
-                background: #ffffff !important;
-                color: #0f172a !important;
-            }
-            .bg-glow,
-            #particle-canvas,
-            header,
-            #ana-sayfa,
-            #terminal,
-            #projeler,
-            #sistem,
-            #iletisim,
-            footer,
-            #project-modal,
-            #toast,
-            .no-print {
-                display: none !important;
-            }
-            main {
-                max-width: 100% !important;
-                padding: 0 !important;
-            }
-            #ozgecmis {
-                padding: 0 !important;
-                opacity: 1 !important;
-                transform: none !important;
-            }
-            .glass-card {
-                background: #ffffff !important;
-                backdrop-filter: none !important;
-                -webkit-backdrop-filter: none !important;
-                border: 1px solid #cbd5e1 !important;
-                box-shadow: none !important;
-                color: #0f172a !important;
-            }
-            #ozgecmis h2,
-            #ozgecmis h3,
-            #ozgecmis .text-white {
-                color: #0f172a !important;
-            }
-            #ozgecmis .text-slate-300,
-            #ozgecmis .text-slate-400 {
-                color: #334155 !important;
-            }
-            #ozgecmis .text-sky-400,
-            #ozgecmis .text-sky-300,
-            #ozgecmis .text-indigo-400,
-            #ozgecmis .text-indigo-300 {
-                color: #0369a1 !important;
-            }
-        }
-        .language-picker { display: flex; gap: 4px; }
-        .language-button { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 48px; padding: 5px 3px; border: 1px solid transparent; border-radius: 8px; color: #94a3b8; font-size: 10px; line-height: 1.2; transition: background-color .2s, border-color .2s, color .2s; }
-        .language-button svg { width: 28px; height: 18px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(148,163,184,.25); }
-        .language-button:hover, .language-button[aria-pressed="true"] { color: #e0f2fe; background: rgba(56,189,248,.1); border-color: rgba(56,189,248,.4); }
-        .language-button:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
-        @media (max-width: 1023px) {
-            .header-content { flex-wrap: wrap; height: auto; min-height: 64px; padding-top: 12px; padding-bottom: 8px; row-gap: 8px; }
-            .language-picker { order: 3; width: 100%; justify-content: center; }
-            #ana-sayfa { padding-top: 160px; }
-        }
-    </style>
+<link rel="stylesheet" href="assets/tailwind.css">
+    <link rel="stylesheet" href="assets/site.css">
 </head>
 <body class="antialiased selection:bg-sky-500/30 selection:text-sky-200">
+    <a href="#main-content" class="skip-link no-print">Ana içeriğe geç</a>
 
     <!-- Arka Plan Gradient ve Etkileşimli Canvas -->
     <div class="bg-glow"></div>
@@ -264,7 +111,7 @@
         </div>
     </header>
 
-    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <main id="main-content" tabindex="-1" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <!-- 1. HERO BÖLÜMÜ -->
         <section id="ana-sayfa" class="min-h-[82vh] flex flex-col justify-center pt-24 pb-12">
@@ -278,7 +125,8 @@
                     Recep Koç
                 </h1>
 
-                <div class="text-lg sm:text-2xl font-mono font-semibold text-slate-200 min-h-[2.5rem] flex items-center mb-6">
+                <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-4">Ben Recep Koç. Gaziantep’te IT destek, bilgi işlem ve teknik operasyon alanlarına odaklanıyorum.</p>
+                <div aria-hidden="true" class="text-lg sm:text-2xl font-mono font-semibold text-slate-200 min-h-[2.5rem] flex items-center mb-6">
                     <span class="text-indigo-400 mr-2">&gt;</span>
                     <span id="typed-role"></span><span class="cursor-blink"></span>
                 </div>
@@ -287,6 +135,7 @@
                     Son kullanıcı desteği, bilgisayar donanımı, yazıcı kurulumu ve teknik bakım süreçlerinde deneyim sahibiyim.
                     Teknik sorunları dikkatle analiz eden, çözüm odaklı ve sistemlerin kesintisiz çalışmasına katkı sunan bir yaklaşımı benimsiyorum.
                 </p>
+                <p class="text-sm text-slate-400 mb-6">Özgeçmişimde 4 teknik yetkinlik ve 2 iş deneyimi kaydı yer alıyor.</p>
 
                 <div class="flex flex-wrap gap-4">
                     <a href="#ozgecmis" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-500 text-white font-semibold text-sm shadow-lg shadow-sky-500/25 hover:shadow-sky-500/40 hover:-translate-y-0.5 transition-all flex items-center gap-2">
@@ -314,6 +163,7 @@
                 <div>
                     <span class="font-mono text-xs uppercase tracking-widest text-sky-400">CV // Recep Koç</span>
                     <h2 class="text-3xl sm:text-4xl font-bold text-white mt-1">Özgeçmiş / CV</h2>
+                    <p class="text-sm text-slate-400 mt-2">4 teknik yetkinlik: kullanıcı desteği, donanım desteği, yazıcı kurulumu ve arıza tespiti. İngilizce seviyem A2.</p>
                     <p class="text-sm sm:text-base text-indigo-300 font-mono mt-1">IT Destek • Bilgi İşlem • Teknik Operasyon</p>
                 </div>
                 <button id="print-cv-btn" type="button" class="no-print px-5 py-2.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 border border-sky-400/40 text-sky-300 font-mono text-xs sm:text-sm font-medium transition flex items-center gap-2 self-start sm:self-auto">
@@ -387,6 +237,7 @@
                     <!-- İş Deneyimi -->
                     <div class="glass-card rounded-2xl p-6 sm:p-7">
                         <h3 class="text-xs font-mono uppercase tracking-wider text-indigo-400 mb-5">İş Deneyimi</h3>
+                        <p class="text-sm text-slate-400 mb-5">2 iş deneyimi kaydı: Gaziantep Kolej Vakfı Özel Okulları ve Gaziantep Teknopark — ACZ İnovasyon Ar-Ge.</p>
                         <div class="space-y-6">
                             <div class="pb-5 border-b border-slate-800/80">
                                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1.5">
@@ -439,6 +290,7 @@
                 </div>
                 <p class="text-sm text-slate-400">Komutları yazıp Enter'a bas veya hızlı tuşlara tıkla.</p>
             </div>
+            <p class="text-sm text-slate-400 mb-4">Terminalde 6 komut var. help komut listesini, whoami adımı ve rolümü, cv özgeçmiş özetini gösterir. skills yetkinliklerimi, contact iletişim bilgilerimi gösterir. clear ekranı temizler. Bu konsol yalnızca bu sayfadaki özgeçmiş bilgilerini gösterir.</p>
 
             <!-- Hızlı Komut Çipleri -->
             <div class="flex flex-wrap gap-2 mb-4">
@@ -472,6 +324,7 @@
                 <!-- Giriş Satırı -->
                 <form id="terminal-form" class="px-5 py-3.5 bg-slate-950/90 border-t border-slate-800 flex items-center gap-2 font-mono text-xs sm:text-sm">
                     <span class="text-emerald-400 shrink-0">recep@cv:~$</span>
+                    <label for="terminal-input" class="sr-only">Terminal komutu</label>
                     <input id="terminal-input" type="text" autocomplete="off" spellcheck="false" placeholder="komut yazın (ör: whoami, cv, contact)..." class="w-full bg-transparent text-white outline-none placeholder:text-slate-600">
                 </form>
             </div>
@@ -486,6 +339,7 @@
                     <p class="text-slate-400 text-sm sm:text-base">
                         İş görüşmeleri ve iletişim için özgeçmişimde yer alan bilgiler aşağıdadır.
                     </p>
+                    <p class="text-slate-400 text-sm mt-3">3 iletişim alanı: ad soyad, telefon ve e-posta. Kopyala düğmeleri ilgili bilgiyi panoya kopyalar. Telefon bağlantısı arama uygulamasını, e-posta bağlantısı posta uygulamasını açar.</p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -531,6 +385,10 @@
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-500">
             <div class="font-mono">&copy; 2026 Recep Koç</div>
             <div>IT Destek • Bilgi İşlem • Teknik Operasyon</div>
+            <div class="flex items-center gap-4">
+                <a href="about.html" class="hover:text-sky-300">Hakkımda</a>
+                <a href="https://github.com/shinseiwex" rel="me" class="hover:text-sky-300">GitHub</a>
+            </div>
         </div>
     </footer>
 
@@ -543,292 +401,6 @@
     </div>
 
     <script src="i18n.js"></script>
-    <script>
-        /* =========================================================
-           1. MOBİL MENÜ
-        ========================================================= */
-        const mobileBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        mobileBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-        mobileMenu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
-        });
-
-        /* =========================================================
-           2. DAKTİLO (TYPING) ALT BAŞLIK ANİMASYONU
-        ========================================================= */
-        const roles = [
-            "IT Destek • Bilgi İşlem • Teknik Operasyon",
-            "Kullanıcı & Donanım Desteği",
-            "Yazıcı Kurulumu & Arıza Tespiti"
-        ];
-        const typedEl = document.getElementById('typed-role');
-        let roleIndex = 0;
-        let charIndex = 0;
-        let isDeleting = false;
-        let typedLanguage = currentLanguage;
-
-        function typeLoop() {
-            if (typedLanguage !== currentLanguage) {
-                typedLanguage = currentLanguage;
-                charIndex = 0;
-                isDeleting = false;
-            }
-            const current = translate(roles[roleIndex]);
-            if (!isDeleting) {
-                typedEl.textContent = current.slice(0, charIndex + 1);
-                charIndex++;
-                if (charIndex === current.length) {
-                    isDeleting = true;
-                    setTimeout(typeLoop, 1800);
-                    return;
-                }
-            } else {
-                typedEl.textContent = current.slice(0, charIndex - 1);
-                charIndex--;
-                if (charIndex === 0) {
-                    isDeleting = false;
-                    roleIndex = (roleIndex + 1) % roles.length;
-                }
-            }
-            setTimeout(typeLoop, isDeleting ? 45 : 85);
-        }
-        typeLoop();
-
-        /* =========================================================
-           3. ETKİLEŞİMLİ PARÇACIK ARKA PLAN (CANVAS)
-        ========================================================= */
-        const canvas = document.getElementById('particle-canvas');
-        const ctx = canvas.getContext('2d');
-        let width = canvas.width = window.innerWidth;
-        let height = canvas.height = window.innerHeight;
-        const mouse = { x: -9999, y: -9999 };
-        let particles = [];
-
-        function createParticles() {
-            particles = [];
-            const count = Math.min(70, Math.floor((width * height) / 18000));
-            for (let i = 0; i < count; i++) {
-                particles.push({
-                    x: Math.random() * width,
-                    y: Math.random() * height,
-                    vx: (Math.random() - 0.5) * 0.45,
-                    vy: (Math.random() - 0.5) * 0.45,
-                    size: Math.random() * 2 + 0.8,
-                    color: i % 2 === 0 ? 'rgba(56, 189, 248, 0.55)' : 'rgba(129, 140, 248, 0.5)'
-                });
-            }
-        }
-
-        function animateParticles() {
-            ctx.clearRect(0, 0, width, height);
-
-            // Fare çevresinde yumuşak ışıma
-            if (mouse.x > 0 && mouse.y > 0) {
-                const grad = ctx.createRadialGradient(mouse.x, mouse.y, 0, mouse.x, mouse.y, 240);
-                grad.addColorStop(0, 'rgba(56, 189, 248, 0.09)');
-                grad.addColorStop(1, 'rgba(56, 189, 248, 0)');
-                ctx.fillStyle = grad;
-                ctx.fillRect(0, 0, width, height);
-            }
-
-            for (let i = 0; i < particles.length; i++) {
-                const p = particles[i];
-                p.x += p.vx;
-                p.y += p.vy;
-
-                if (p.x < 0 || p.x > width) p.vx *= -1;
-                if (p.y < 0 || p.y > height) p.vy *= -1;
-
-                // Fareye yumuşak tepki
-                const dx = p.x - mouse.x;
-                const dy = p.y - mouse.y;
-                const dist = Math.sqrt(dx * dx + dy * dy);
-                if (dist < 140) {
-                    p.x += (dx / dist) * 0.8;
-                    p.y += (dy / dist) * 0.8;
-                }
-
-                ctx.beginPath();
-                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
-                ctx.fillStyle = p.color;
-                ctx.fill();
-
-                // Yakın parçacıkları bağla
-                for (let j = i + 1; j < particles.length; j++) {
-                    const p2 = particles[j];
-                    const d = Math.hypot(p.x - p2.x, p.y - p2.y);
-                    if (d < 120) {
-                        ctx.beginPath();
-                        ctx.moveTo(p.x, p.y);
-                        ctx.lineTo(p2.x, p2.y);
-                        ctx.strokeStyle = `rgba(148, 163, 184, ${0.12 * (1 - d / 120)})`;
-                        ctx.lineWidth = 0.7;
-                        ctx.stroke();
-                    }
-                }
-            }
-            requestAnimationFrame(animateParticles);
-        }
-
-        window.addEventListener('resize', () => {
-            width = canvas.width = window.innerWidth;
-            height = canvas.height = window.innerHeight;
-            createParticles();
-        });
-        window.addEventListener('mousemove', (e) => {
-            mouse.x = e.clientX;
-            mouse.y = e.clientY;
-        });
-
-        window.onload = function () {
-            createParticles();
-            animateParticles();
-        };
-
-        /* =========================================================
-           4. SCROLL REVEAL
-        ========================================================= */
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
-            });
-        }, { threshold: 0.12 });
-
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-        /* =========================================================
-           5. İNTERAKTİF TERMİNAL
-        ========================================================= */
-        const termOutput = document.getElementById('terminal-output');
-        const termForm = document.getElementById('terminal-form');
-        const termInput = document.getElementById('terminal-input');
-
-        const commands = {
-            help: `
-<div class="text-sky-300 font-semibold mb-1">Kullanılabilir Komutlar:</div>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-1 text-slate-300">
-  <div><span class="text-indigo-300">whoami</span>  → Ad soyad ve uzmanlık alanı</div>
-  <div><span class="text-indigo-300">cv</span>      → Özgeçmiş özeti</div>
-  <div><span class="text-indigo-300">skills</span>  → Teknik yetkinlikler, dil ve ilgi alanları</div>
-  <div><span class="text-indigo-300">contact</span> → CV iletişim bilgileri</div>
-  <div><span class="text-indigo-300">clear</span>   → Terminali temizle</div>
-</div>`,
-            whoami: `
-<div class="space-y-0.5 text-slate-200">
-  <div><span class="text-sky-400 font-semibold">Ad Soyad:</span> Recep Koç</div>
-  <div><span class="text-indigo-300">Rol:</span> IT Destek • Bilgi İşlem • Teknik Operasyon</div>
-</div>`,
-            cv: `
-<div class="space-y-1 text-slate-200">
-  <div class="text-sky-400 font-semibold">Recep Koç — IT Destek • Bilgi İşlem • Teknik Operasyon</div>
-  <div><span class="text-indigo-300">Eğitim:</span> Ahmet Erkul Mesleki ve Teknik Anadolu Lisesi — Yazılım Geliştirme</div>
-  <div><span class="text-indigo-300">İş Deneyimi:</span> Gaziantep Kolej Vakfı Özel Okulları (Bilgi İşlem Departmanı) • Gaziantep Teknopark (ACZ İnovasyon Ar-Ge)</div>
-  <div><span class="text-indigo-300">Referans:</span> IT Destek Uzmanı / Ahmet BASYAN (+90 539 246 05 07)</div>
-</div>`,
-            skills: `
-<div class="space-y-1 text-slate-200">
-  <div><span class="text-sky-400">• Teknik Yetkinlikler:</span> Kullanıcı desteği, Donanım desteği, Yazıcı kurulumu, Arıza tespiti</div>
-  <div><span class="text-indigo-300">• Yabancı Dil:</span> İngilizce (A2)</div>
-  <div><span class="text-emerald-400">• İlgi Alanları:</span> Teknoloji, Bilgisayar donanımı, Spor, Müzik, Bilgisayar oyunları</div>
-</div>`,
-            contact: `
-<div class="space-y-0.5 text-slate-200">
-  <div><span class="text-sky-400">Ad Soyad:</span> Recep Koç</div>
-  <div><span class="text-indigo-300">Telefon:</span> 0533 667 92 27</div>
-  <div><span class="text-indigo-300">E-posta:</span> rkoc1613@gmail.com</div>
-</div>`
-        };
-
-        function runCommand(rawCmd) {
-            const cmd = rawCmd.trim().toLowerCase();
-            if (!cmd) return;
-
-            if (cmd === 'clear') {
-                termOutput.innerHTML = '';
-                return;
-            }
-
-            const cmdLine = document.createElement('div');
-            cmdLine.dataset.commandInput = '';
-            cmdLine.innerHTML = `<span class="text-emerald-400">recep@cv:~$</span> <span class="text-white">${cmd.replace(/</g, '&lt;')}</span>`;
-            termOutput.appendChild(cmdLine);
-
-            const resLine = document.createElement('div');
-            resLine.className = 'pl-2 border-l-2 border-slate-700/70';
-            if (commands[cmd]) {
-                resLine.innerHTML = commands[cmd];
-            } else {
-                resLine.innerHTML = `<span class="text-rose-400">Komut bulunamadı:</span> <span class="text-slate-300">${cmd.replace(/</g, '&lt;')}</span> — yardım için <span class="text-sky-400">help</span> yazın.`;
-            }
-            localizeElement(resLine);
-            termOutput.appendChild(resLine);
-            termOutput.scrollTop = termOutput.scrollHeight;
-        }
-
-        termForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            runCommand(termInput.value);
-            termInput.value = '';
-        });
-
-        document.querySelectorAll('.cmd-chip').forEach(btn => {
-            btn.addEventListener('click', () => {
-                runCommand(btn.getAttribute('data-cmd'));
-                termInput.focus();
-            });
-        });
-
-        /* =========================================================
-           6. KOPYALA + TOAST BİLDİRİMİ & YAZDIR / PDF
-        ========================================================= */
-        const toast = document.getElementById('toast');
-        let toastTimer = null;
-
-        function showToast(message) {
-            const label = toast.querySelector('span');
-            if (label && message) {
-                originalTexts.set(label.firstChild, message);
-                label.firstChild.textContent = translate(message);
-            }
-            toast.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
-            clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => {
-                toast.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
-            }, 2200);
-        }
-
-        function copyToClipboard(text, message) {
-            if (!text) return;
-            const tempInput = document.createElement('textarea');
-            tempInput.value = text;
-            document.body.appendChild(tempInput);
-            tempInput.select();
-            try {
-                document.execCommand('copy');
-                showToast(message || 'Kopyalandı!');
-            } catch (err) {
-                showToast('Kopyalanamadı');
-            }
-            document.body.removeChild(tempInput);
-        }
-
-        document.querySelectorAll('.copy-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                copyToClipboard(btn.getAttribute('data-copy'), 'Kopyalandı!');
-            });
-        });
-
-        const printCvBtn = document.getElementById('print-cv-btn');
-        if (printCvBtn) {
-            printCvBtn.addEventListener('click', () => {
-                window.print();
-            });
-        }
-    </script>
+    <script src="main.js"></script>
 </body>
 </html>
